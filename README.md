@@ -9,14 +9,14 @@ A premium, modern, reliable, and professional allopathic pharmacy web applicatio
 - **Business Name**: Pankaj Medicals
 - **Owner**: Dr. Pankaj Srivastava (`OWNER · PANKAJ MEDICALS`)
 - **Registered Pharmacists**:
-  1. **Mr. Rajjan Lal** (s/o Bhawani Prasad · Reg. No. **114868**)
-  2. **Mr. Vishesh Tripathi** (s/o Rajendra Kumar Tripathi · Reg. No. **98210**)
+  1. **Mr. Rajjan Lal** (s/o Bhawani Prasad · D. Pharma · Reg. No. **114868**)
+  2. **Mr. Vishesh Tripathi** (s/o Rajendra Kumar Tripathi · B. Pharma · Reg. No. **98210**)
 - **Business Type**: Allopathic Pharmacy
 - **Retail Store Policy**: **Physical, Direct Sale Medical Store Only** (Direct counter sales and in-person purchases only; no online delivery)
 - **Dispensary Hours**: **Open 24 Hours, 7 Days a Week (365 Days)**
 - **Location**: 56-C, Seth Ghannumal Road, Singar Nagar, Alambagh, Lucknow, Uttar Pradesh – 226005, India ([Open on Google Maps](https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA))
 - **Brand Personality**: Premium, Modern, Reliable, Professional
-- **Contact / Helpline**: +91 86048 32357 (Ext: 205, 209)
+- **Contact / Helpline**: +91 86048 32357 (Ext: 205, 219)
 - **WhatsApp**: +91 86048 32357 (`https://wa.me/918604832357`)
 - **Official Email Addresses**:
   - `mail@pankajmedical.in`
@@ -76,8 +76,8 @@ A premium, modern, reliable, and professional allopathic pharmacy web applicatio
 - **Brand Story & 3 Pillars**: Comprehensive breakdown of Trust, Professionalism, and Convenience.
 - **Meet the Owner & Registered Pharmacists Section**:
   - **Dr. Pankaj Srivastava** (`OWNER · PANKAJ MEDICALS`)
-  - **Mr. Rajjan Lal** (`REGISTERED PHARMACIST`, s/o Bhawani Prasad · Reg. No. 114868)
-  - **Mr. Vishesh Tripathi** (`REGISTERED PHARMACIST`, s/o Rajendra Kumar Tripathi · Reg. No. 98210)
+  - **Mr. Rajjan Lal** (`REGISTERED PHARMACIST`, s/o Bhawani Prasad · D. Pharma · Reg. No. 114868)
+  - **Mr. Vishesh Tripathi** (`REGISTERED PHARMACIST`, s/o Rajendra Kumar Tripathi · B. Pharma · Reg. No. 98210)
 - **Retail Store Policy**: Highlighted notice that Pankaj Medicals is strictly a Physical Direct Sale Medical Store (Open 24 Hours, 7 Days a week; no online delivery).
 - **Core Commitments**: Patient Safety First, Cold-Chain Storage, Transparent Pricing, and Responsible Practice.
 
@@ -87,7 +87,7 @@ A premium, modern, reliable, and professional allopathic pharmacy web applicatio
   - Interactive drag-and-drop file upload (JPG, PNG, PDF up to 10MB) with filename/filesize preview and remove option.
   - Fields for Patient Full Name, Phone / WhatsApp, Doctor's Name, and Supply Duration / Notes.
   - Clear notice: advance review for fast counter pickup at our 24/7 store.
-- **Direct Pharmacy Helpline**: +91 86048 32357 (Ext: 205, 209) | **WhatsApp**: +91 86048 32357.
+- **Direct Pharmacy Helpline**: +91 86048 32357 (Ext: 205, 219) | **WhatsApp**: +91 86048 32357.
 - **Dispensary Address**: 56-C, Seth Ghannumal Road, Singar Nagar, Alambagh, Lucknow with 1-click [Google Maps directions](https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA).
 - **Operating Hours**: Open 24 Hours, 7 Days a week (Monday – Sunday / 365 Days).
 - **General Inquiry Form**: Submit inquiries for medicine rates, stock availability, or directions.
