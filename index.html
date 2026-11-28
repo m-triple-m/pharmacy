@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pankaj Medicals | Your Health, Our Priority</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+  <!-- Main Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="index.html" class="flex items-center gap-3 group">
+          <img src="images/logo.jpg" alt="Pankaj Medicals Logo" class="h-12 w-auto object-contain rounded-lg shadow-sm">
+          <div class="hidden sm:block">
+            <div class="font-extrabold text-xl tracking-tight leading-none">
+              <span class="text-[#004289]">PANKAJ</span><span class="text-[#00a63f]"> MEDICALS</span>
+            </div>
+            <div class="text-[10px] font-bold tracking-wider uppercase text-slate-400 mt-1">Your Health, Our Priority.
+            </div>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+          <a href="index.html" class="text-brand-600 border-b-2 border-brand-600 pb-1">Home</a>
+          <a href="products.html" class="hover:text-brand-600 transition">Medicines</a>
+          <a href="about.html" class="hover:text-brand-600 transition">About Us</a>
+          <a href="contact.html" class="hover:text-brand-600 transition">Contact</a>
+        </nav>
+
+        <!-- Right Action Items -->
+        <div class="flex items-center gap-3">
+          <a href="contact.html"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-white bg-brand-600 hover:bg-brand-700 transition shadow-sm">
+            Contact Pharmacist
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button id="mobile-menu-btn"
+            class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none"
+            aria-label="Toggle menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-5 space-y-2">
+      <a href="index.html"
+        class="block px-3 py-2 rounded-lg text-base font-semibold text-brand-600 bg-brand-50">Home</a>
+      <a href="products.html"
+        class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Medicines</a>
+      <a href="about.html"
+        class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">About Us</a>
+      <a href="contact.html"
+        class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Contact</a>
+      <div class="pt-2">
+        <a href="contact.html"
+          class="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-sm bg-brand-600 text-white shadow-md">
+          Contact Pharmacist
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-emerald-50/60 via-white to-slate-50 py-16 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Text Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-brand-800 text-xs font-bold tracking-wide uppercase">
+            <svg class="w-4 h-4 text-brand-600" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            Allopathic Pharmacy · Singar Nagar, Alambagh, Lucknow
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+            Welcome to <span class="text-[#004289]">Pankaj</span> <span class="text-[#00a63f]">Medicals</span>
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Your trusted allopathic pharmacy managed by <strong>Dr. Pankaj Srivastava</strong>. Dedicated to building a
+            reliable, professional, and customer-focused pharmacy experience in Lucknow.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="products.html"
+              class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-center shadow-lg shadow-brand-600/30 transition transform hover:-translate-y-0.5">
+              Explore Medicine Rates
+            </a>
+            <a href="contact.html"
+              class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-800 font-bold border border-slate-200 shadow-sm transition text-center">
+              Contact &amp; Inquire
+            </a>
+          </div>
+
+          <!-- Trust metrics matching logo -->
+          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-slate-200/80">
+            <div class="flex items-center gap-2">
+              <span class="text-xl">🛡️</span>
+              <div>
+                <div class="text-sm font-extrabold text-slate-900">Quality</div>
+                <div class="text-[11px] text-slate-500 font-medium">Medicines</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xl">👨‍👩‍👧</span>
+              <div>
+                <div class="text-sm font-extrabold text-slate-900">Better</div>
+                <div class="text-[11px] text-slate-500 font-medium">Care</div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-xl">🤝</span>
+              <div>
+                <div class="text-sm font-extrabold text-slate-900">Trusted</div>
+                <div class="text-[11px] text-slate-500 font-medium">Always</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Image / Visual Card -->
+        <div class="lg:col-span-5 relative">
+          <div
+            class="relative mx-auto max-w-md rounded-3xl overflow-hidden shadow-2xl shadow-emerald-900/10 border-4 border-white bg-white">
+            <img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=800&q=80"
+              alt="Pharmacist reviewing medicine" class="w-full h-96 object-cover">
+
+            <div class="p-6 bg-white space-y-3">
+              <div class="flex items-center justify-between">
+                <span
+                  class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-brand-700">
+                  <span class="w-2 h-2 rounded-full bg-brand-500"></span> Pharmacist &amp; Owner
+                </span>
+                <span class="text-xs font-bold text-slate-800">Dr. Pankaj Srivastava</span>
+              </div>
+              <p class="text-sm font-medium text-slate-700">&ldquo;Dedicated to building a reliable and customer-focused
+                pharmacy experience in Lucknow.&rdquo;</p>
+              <div class="pt-2 text-[11px] text-slate-500 flex items-center gap-1.5 border-t border-slate-100">
+                <svg class="w-3.5 h-3.5 text-brand-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Singar Nagar, Alambagh, Lucknow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Pillars Banner: Trust, Professionalism, Convenience -->
+  <section class="py-10 bg-white border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Pillar 1: Trust -->
+        <div
+          class="p-6 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-4 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-100 text-[#004289] flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Brand Pillar</span>
+            <h4 class="font-bold text-slate-900 text-base mt-0.5">Trust</h4>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              A reliable pharmacy managed by <strong>Dr. Pankaj Srivastava</strong>, ensuring authentic medicines and
+              dedicated care.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Professionalism -->
+        <div
+          class="p-6 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-4 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-[#00a63f] flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Brand Pillar</span>
+            <h4 class="font-bold text-slate-900 text-base mt-0.5">Professionalism</h4>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              Premium presentation, organized medicine categories, and responsible pharmacy practices.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pillar 3: Convenience -->
+        <div
+          class="p-6 rounded-2xl bg-slate-50 border border-slate-100 flex items-start gap-4 hover:shadow-md transition">
+          <div class="w-12 h-12 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Brand Pillar</span>
+            <h4 class="font-bold text-slate-900 text-base mt-0.5">Convenience</h4>
+            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+              Easy contact, clear directions in Singar Nagar, quick medicine enquiries, and responsive customer support.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Health Categories -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Explore by Category</span>
+          <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Shop Health Essentials</h2>
+        </div>
+        <a href="products.html"
+          class="inline-flex items-center text-sm font-bold text-brand-600 hover:text-brand-700 group">
+          View All Categories <span class="ml-1 group-hover:translate-x-1 transition">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+        <!-- Category Item -->
+        <a href="products.html?cat=prescription"
+          class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition text-center flex flex-col items-center">
+          <div
+            class="w-14 h-14 rounded-full bg-emerald-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+            </svg>
+          </div>
+          <span class="text-sm font-bold text-slate-800">Prescription</span>
+          <span class="text-[11px] text-slate-400 mt-1">120+ Items</span>
+        </a>
+
+        <a href="products.html?cat=pain-relief"
+          class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition text-center flex flex-col items-center">
+          <div
+            class="w-14 h-14 rounded-full bg-emerald-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+          </div>
+          <span class="text-sm font-bold text-slate-800">Pain Relief</span>
+          <span class="text-[11px] text-slate-400 mt-1">85+ Items</span>
+        </a>
+
+        <a href="products.html?cat=vitamins"
+          class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition text-center flex flex-col items-center">
+          <div
+            class="w-14 h-14 rounded-full bg-emerald-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <span class="text-sm font-bold text-slate-800">Vitamins</span>
+          <span class="text-[11px] text-slate-400 mt-1">150+ Items</span>
+        </a>
+
+        <a href="products.html?cat=skincare"
+          class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition text-center flex flex-col items-center">
+          <div
+            class="w-14 h-14 rounded-full bg-emerald-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
+            </svg>
+          </div>
+          <span class="text-sm font-bold text-slate-800">Skin Care</span>
+          <span class="text-[11px] text-slate-400 mt-1">90+ Items</span>
+        </a>
+
+        <a href="products.html?cat=cold-flu"
+          class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition text-center flex flex-col items-center">
+          <div
+            class="w-14 h-14 rounded-full bg-emerald-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 00-9.78 2.096A4.001 4.001 0 003 15z" />
+            </svg>
+          </div>
+          <span class="text-sm font-bold text-slate-800">Cold & Flu</span>
+          <span class="text-[11px] text-slate-400 mt-1">60+ Items</span>
+        </a>
+
+        <a href="products.html?cat=devices"
+          class="group bg-white p-5 rounded-2xl border border-slate-200/80 hover:border-brand-500 hover:shadow-md transition text-center flex flex-col items-center">
+          <div
+            class="w-14 h-14 rounded-full bg-emerald-50 text-brand-600 flex items-center justify-center mb-3 group-hover:scale-110 transition">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+            </svg>
+          </div>
+          <span class="text-sm font-bold text-slate-800">Devices</span>
+          <span class="text-[11px] text-slate-400 mt-1">45+ Items</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Best Sellers Grid -->
+  <section class="py-16 bg-white border-y border-slate-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Verified Pricing</span>
+          <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Featured Medicines</h2>
+        </div>
+        <a href="products.html" class="inline-flex items-center text-sm font-bold text-brand-600 hover:text-brand-700">
+          View All 17 Medicines &rarr;
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1: Thyronorm -->
+        <div
+          class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition flex flex-col group">
+          <div class="relative bg-slate-100 aspect-square overflow-hidden">
+            <img src="images/medicine-placeholder.svg" alt="TAB.THYRONORM 25MCG"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span
+              class="absolute top-3 left-3 bg-amber-500 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">Rx
+              Required</span>
+            <span
+              class="absolute top-3 right-3 bg-slate-900/70 text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-md">#1</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs text-brand-600 font-semibold uppercase">Prescription</span>
+              <h3 class="font-bold text-slate-900 text-base mt-1 line-clamp-1">TAB.THYRONORM 25MCG</h3>
+              <p class="text-xs text-slate-500 mt-1 line-clamp-2">Treatment of Hypothyroidism. Helps restore normal
+                thyroid levels.</p>
+              <div class="mt-2 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-1 rounded-lg">
+                Uses: Treatment of Hypothyroidism
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
+                <span class="text-lg font-black text-slate-900">₹186.60</span>
+              </div>
+              <a href="contact.html?med=TAB.THYRONORM%2025MCG"
+                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                Inquire
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Zerodol SP -->
+        <div
+          class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition flex flex-col group">
+          <div
+            class="relative bg-white aspect-square overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
+            <img src="images/products/zerodol-sp.jpg" alt="TAB.ZERODOL SP"
+              class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
+            <span
+              class="absolute top-3 left-3 bg-amber-500 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">Rx
+              Required</span>
+            <span
+              class="absolute top-3 right-3 bg-slate-900/70 text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-md">#3</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs text-brand-600 font-semibold uppercase">Pain Relief</span>
+                <span class="text-[10px] font-bold text-slate-500">Ipca</span>
+              </div>
+              <h3 class="font-bold text-slate-900 text-base mt-1 line-clamp-1">TAB.ZERODOL SP</h3>
+              <p class="text-xs text-slate-500 mt-1 line-clamp-2">Antipyretic and analgesic properties for joint/muscle
+                pain and swelling.</p>
+              <div class="mt-2 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-1 rounded-lg">
+                Uses: Antipyretic, Analgesic
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
+                <span class="text-lg font-black text-slate-900">₹150.85</span>
+              </div>
+              <a href="contact.html?med=TAB.ZERODOL%20SP"
+                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                Inquire
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Limcee -->
+        <div
+          class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition flex flex-col group">
+          <div class="relative bg-slate-100 aspect-square overflow-hidden">
+            <img src="images/medicine-placeholder.svg" alt="TAB.LIMCEE 500MG"
+              class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            <span
+              class="absolute top-3 left-3 bg-emerald-500 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">Popular
+              OTC</span>
+            <span
+              class="absolute top-3 right-3 bg-slate-900/70 text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-md">#13</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <span class="text-xs text-brand-600 font-semibold uppercase">Vitamins & Supplements</span>
+              <h3 class="font-bold text-slate-900 text-base mt-1 line-clamp-1">TAB.LIMCEE 500MG</h3>
+              <p class="text-xs text-slate-500 mt-1 line-clamp-2">Chewable Vitamin C (Ascorbic acid) 500mg antioxidant
+                tablets.</p>
+              <div class="mt-2 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-1 rounded-lg">
+                Uses: Antioxidant (Ascorbic acid)
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
+                <span class="text-lg font-black text-slate-900">₹24.68</span>
+              </div>
+              <a href="contact.html?med=TAB.LIMCEE%20500MG"
+                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                Inquire
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Durajoint GM -->
+        <div
+          class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition flex flex-col group">
+          <div
+            class="relative bg-white aspect-square overflow-hidden flex items-center justify-center p-3 border-b border-slate-100">
+            <img src="images/products/durajoint-gm.jpg" alt="TAB.DURAJOINT GM"
+              class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
+            <span
+              class="absolute top-3 left-3 bg-emerald-500 text-white text-[11px] font-bold px-2 py-0.5 rounded-full">Joint
+              Care</span>
+            <span
+              class="absolute top-3 right-3 bg-slate-900/70 text-white text-[10px] font-extrabold px-1.5 py-0.5 rounded-md">#5</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-xs text-brand-600 font-semibold uppercase">Joint Mobility</span>
+                <span class="text-[10px] font-bold text-slate-500">Abbott</span>
+              </div>
+              <h3 class="font-bold text-slate-900 text-base mt-1 line-clamp-1">TAB.DURAJOINT GM</h3>
+              <p class="text-xs text-slate-500 mt-1 line-clamp-2">Treatment of Osteoarthritis for relieving joint pain
+                and swelling.</p>
+              <div class="mt-2 text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2 py-1 rounded-lg">
+                Uses: Osteoarthritis, Joint Pain
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
+                <span class="text-lg font-black text-slate-900">₹448.41</span>
+              </div>
+              <a href="contact.html?med=TAB.DURAJOINT%20GM"
+                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                Inquire
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How Ordering Medicines Works -->
+  <section class="py-16 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Simple Process</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">How to Inquire &amp; Order Medicines</h2>
+        <p class="text-slate-600 text-sm mt-2">Get authentic medicines at transparent wholesale rates in 3 simple steps.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 text-center relative shadow-sm">
+          <div
+            class="w-12 h-12 rounded-full bg-brand-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4 shadow-md shadow-brand-600/30">
+            1</div>
+          <h3 class="font-bold text-slate-900 text-lg mb-2">Browse Medicine List</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Check official MRP and therapeutic uses on our product
+            catalog.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 text-center relative shadow-sm">
+          <div
+            class="w-12 h-12 rounded-full bg-brand-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4 shadow-md shadow-brand-600/30">
+            2</div>
+          <h3 class="font-bold text-slate-900 text-lg mb-2">Contact &amp; Confirm</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Call our 24/7 pharmacist helpline or send a message to
+            confirm your required quantities.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl border border-slate-200 text-center relative shadow-sm">
+          <div
+            class="w-12 h-12 rounded-full bg-brand-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4 shadow-md shadow-brand-600/30">
+            3</div>
+          <h3 class="font-bold text-slate-900 text-lg mb-2">Doorstep Delivery</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">Safely packed in temperature-controlled packaging and
+            dispatched with Cash on Delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="py-12 bg-gradient-to-r from-brand-800 to-emerald-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl font-extrabold">Need Help with Your Medication?</h3>
+        <p class="text-emerald-200 text-sm mt-1">Speak directly with our certified clinical pharmacists. Free
+          consultation.</p>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="contact.html"
+          class="px-6 py-3 rounded-xl bg-white text-brand-900 font-bold text-sm hover:bg-emerald-50 transition shadow-lg">
+          Talk to a Pharmacist
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 text-sm pt-14 pb-8 mt-auto border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        <!-- Col 1 -->
+        <div class="lg:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="images/logo.jpg" alt="Pankaj Medicals Logo"
+              class="h-12 w-auto object-contain rounded-lg bg-white p-1">
+            <div>
+              <div class="font-extrabold text-xl text-white">
+                <span class="text-blue-400">PANKAJ</span> <span class="text-emerald-400">MEDICALS</span>
+              </div>
+              <div class="text-[10px] text-emerald-300 font-semibold">Your Health, Our Priority.</div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+            Allopathic Pharmacy managed by <strong>Dr. Pankaj Srivastava</strong>. Delivering quality medicines, better
+            patient care, and trusted service always in Lucknow.
+          </p>
+          <div class="pt-2 text-xs text-slate-500">
+            <div>Quality Medicines | Better Care | Trusted Always</div>
+          </div>
+        </div>
+
+        <!-- Col 2 -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="index.html" class="hover:text-emerald-400 transition">Home</a></li>
+            <li><a href="products.html" class="hover:text-emerald-400 transition">Medicines</a></li>
+            <li><a href="about.html" class="hover:text-emerald-400 transition">About Us</a></li>
+            <li><a href="contact.html" class="hover:text-emerald-400 transition">Contact &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3 -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Departments</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="products.html?cat=prescription" class="hover:text-emerald-400 transition">Prescription Rx</a>
+            </li>
+            <li><a href="products.html?cat=pain-relief" class="hover:text-emerald-400 transition">Pain Management</a>
+            </li>
+            <li><a href="products.html?cat=vitamins" class="hover:text-emerald-400 transition">Immunity &amp;
+                Vitamins</a></li>
+            <li><a href="products.html?cat=devices" class="hover:text-emerald-400 transition">Diagnostic Devices</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Col 4 -->
+        <div>
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Contact Info</h4>
+          <div class="space-y-2 text-xs">
+            <p>56-C, Seth Ghannumal Road<br>Singar Nagar, Alambagh<br>Lucknow, UP – 226005, India</p>
+            <p class="text-emerald-400 font-semibold"><a href="tel:+918604832357" class="hover:underline">+91 86048
+                32357 (Ext. 205)</a></p>
+            <p>Mon - Sat: 8:00 AM - 10:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 Pankaj Medicals. All rights reserved.</p>
+        <p class="text-[11px] text-center md:text-right max-w-md text-slate-500">
+          Disclaimer: Information on this site is provided for informational purposes and is not a substitute for
+          professional medical advice.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

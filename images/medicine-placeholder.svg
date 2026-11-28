@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="50%" stop-color="#f1f5f9" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0056b3" />
+      <stop offset="100%" stop-color="#00356e" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#00a63f" />
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.08" />
+    </filter>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="600" height="450" fill="url(#bgGrad)" />
+
+  <!-- Subtle grid pattern -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-opacity="0.25">
+    <line x1="0" y1="90" x2="600" y2="90" />
+    <line x1="0" y1="180" x2="600" y2="180" />
+    <line x1="0" y1="270" x2="600" y2="270" />
+    <line x1="0" y1="360" x2="600" y2="360" />
+    <line x1="120" y1="0" x2="120" y2="450" />
+    <line x1="240" y1="0" x2="240" y2="450" />
+    <line x1="360" y1="0" x2="360" y2="450" />
+    <line x1="480" y1="0" x2="480" y2="450" />
+  </g>
+
+  <!-- Center Card Container -->
+  <g filter="url(#softShadow)">
+    <rect x="175" y="65" width="250" height="250" rx="36" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" />
+  </g>
+
+  <!-- Pharmacy Cross Badge (Subtle background) -->
+  <g opacity="0.08" fill="#004289">
+    <path d="M 285 115 H 315 V 175 H 375 V 205 H 315 V 265 H 285 V 205 H 225 V 175 H 285 Z" />
+  </g>
+
+  <!-- Main Capsule Illustration -->
+  <g transform="translate(300, 185) rotate(-35)">
+    <!-- Capsule Left (Blue) -->
+    <path d="M -60 -26 C -74.3 -26 -86 -14.3 -86 0 C -86 14.3 -74.3 26 -60 26 L 0 26 L 0 -26 Z" fill="url(#blueGrad)" />
+    <!-- Capsule Right (Green) -->
+    <path d="M 0 -26 L 60 -26 C 74.3 -26 86 -14.3 86 0 C 86 14.3 74.3 26 60 26 L 0 26 Z" fill="url(#greenGrad)" />
+    <!-- Capsule Divider Line -->
+    <line x1="0" y1="-26" x2="0" y2="26" stroke="#ffffff" stroke-width="3" />
+    <!-- Gloss Highlight -->
+    <path d="M -60 -16 C -70 -16 -76 -8 -76 0 C -76 3 -74 4 -72 2 C -68 -6 -58 -10 -40 -10 L 40 -10 C 58 -10 68 -6 72 2 C 74 4 76 3 76 0 C 76 -8 70 -16 60 -16 Z" fill="#ffffff" opacity="0.35" />
+    <!-- Small Medical Cross on Capsule -->
+    <path d="M -34 -8 H -26 V -16 H -20 V -8 H -12 V -2 H -20 V 6 H -26 V -2 H -34 Z" fill="#ffffff" opacity="0.9" />
+  </g>
+
+  <!-- Accompanying Medicine Tablet / Pill -->
+  <g transform="translate(365, 230)" filter="url(#softShadow)">
+    <circle cx="0" cy="0" r="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+    <circle cx="0" cy="0" r="22" fill="#f8fafc" />
+    <line x1="-16" y1="0" x2="16" y2="0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" />
+  </g>
+
+  <!-- Labels & Subtext -->
+  <g text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, -apple-system, sans-serif">
+    <rect x="200" y="335" width="200" height="26" rx="13" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5" />
+    <text x="300" y="352" font-size="11" font-weight="700" fill="#047857" letter-spacing="1">AUTHENTIC MEDICINE</text>
+    <text x="300" y="388" font-size="14" font-weight="800" fill="#1e293b" letter-spacing="0.5">Pankaj Medicals</text>
+    <text x="300" y="408" font-size="11" font-weight="500" fill="#64748b">Verified Pharmaceutical Package</text>
+  </g>
+</svg>
