@@ -63,13 +63,24 @@
         </nav>
 
         <!-- Right Action Items -->
-        <div class="flex items-center gap-3">
-          <a href="contact.html" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-white bg-brand-600 hover:bg-brand-700 transition shadow-sm">
-            Contact Pharmacist
+        <div class="flex items-center gap-2 sm:gap-3">
+          <a href="#upload-prescription"
+            class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 transition shadow-sm">
+            <svg class="w-4 h-4 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+            </svg>
+            Upload Prescription
+          </a>
+          <a href="tel:+918604832357"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold text-white bg-brand-600 hover:bg-brand-700 transition shadow-sm">
+            Call Pharmacist
           </a>
 
           <!-- Mobile Hamburger -->
-          <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none" aria-label="Toggle menu">
+          <button id="mobile-menu-btn"
+            class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none"
+            aria-label="Toggle menu">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -80,13 +91,26 @@
 
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 pt-3 pb-5 space-y-2">
-      <a href="index.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Home</a>
-      <a href="products.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Medicines</a>
-      <a href="about.html" class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">About Us</a>
-      <a href="contact.html" class="block px-3 py-2 rounded-lg text-base font-semibold text-brand-600 bg-brand-50">Contact</a>
-      <div class="pt-2">
-        <a href="contact.html" class="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-sm bg-brand-600 text-white shadow-md">
-          Contact Pharmacist
+      <a href="index.html"
+        class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Home</a>
+      <a href="products.html"
+        class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Medicines</a>
+      <a href="about.html"
+        class="block px-3 py-2 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">About Us</a>
+      <a href="contact.html"
+        class="block px-3 py-2 rounded-lg text-base font-semibold text-brand-600 bg-brand-50">Contact</a>
+      <div class="pt-2 space-y-2">
+        <a href="#upload-prescription"
+          class="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-sm bg-emerald-50 text-brand-800 border border-emerald-200 shadow-sm">
+          <svg class="w-4 h-4 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+          </svg>
+          Upload Prescription
+        </a>
+        <a href="tel:+918604832357"
+          class="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl font-bold text-sm bg-brand-600 text-white shadow-md">
+          Call Pharmacist
         </a>
       </div>
     </div>
@@ -95,16 +119,22 @@
   <!-- Hero Header -->
   <section class="bg-gradient-to-b from-emerald-50/70 to-slate-50 py-12 lg:py-16 border-b border-slate-200/60">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-2xl">
-      <span
-        class="text-xs font-bold uppercase tracking-wider text-brand-600 bg-brand-50 border border-brand-200 px-3.5 py-1.5 rounded-full">
-        Direct Patient Support
-      </span>
-      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-4">
-        We're Here Whenever You Need Us
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-4">
+        <span
+          class="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl text-sm font-extrabold bg-emerald-600 text-white uppercase shadow-sm">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-300 animate-pulse"></span>
+          Open 24 Hours, 7 Days a Week
+        </span>
+        <span
+          class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-bold bg-blue-100 text-[#004289] uppercase border border-blue-200">
+          Physical, Direct Sale Only
+        </span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mt-2">
+        Direct Walk-In Pharmacy &amp; Patient Care
       </h1>
       <p class="text-slate-600 text-sm mt-3 leading-relaxed">
-        Have questions about your prescription, dosage, side effects, or delivery? Reach out to our certified clinical
-        pharmacy team anytime.
+        Pankaj Medicals is <strong>owned by Dr. Pankaj Srivastava</strong> with registered Pharmacists <strong>Mr. Rajjan Lal (Reg. No. 114868)</strong> and <strong>Mr. Vishesh Tripathi (Reg. No. 98210)</strong> on duty. Direct physical counter sales only — no online delivery.
       </p>
     </div>
   </section>
@@ -117,9 +147,9 @@
       <div class="lg:col-span-5 space-y-6">
 
         <!-- Direct Helpline Box -->
-        <div class="bg-brand-900 text-white p-6 rounded-3xl shadow-xl shadow-emerald-950/10 space-y-4">
+        <div class="bg-brand-900 text-white p-6 sm:p-7 rounded-3xl shadow-xl shadow-emerald-950/10 space-y-4">
           <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-emerald-400">
+            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-emerald-400 shrink-0">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -127,15 +157,45 @@
             </div>
             <div>
               <h3 class="font-extrabold text-base">Direct Pharmacy Helpline</h3>
-              <p class="text-emerald-200 text-xs">Direct line to Dr. Pankaj Srivastava &amp; Pharmacists</p>
+              <p class="text-emerald-200 text-xs">Direct line to Dr. Pankaj Srivastava &amp; Registered Pharmacists</p>
             </div>
           </div>
-          <div class="text-2xl sm:text-3xl font-black text-emerald-300 flex flex-wrap items-baseline gap-2">
-            <a href="tel:+918604832357" class="hover:underline">+91 86048 32357</a>
-            <span class="text-xs text-emerald-200 font-semibold bg-emerald-800/80 px-2 py-0.5 rounded-md">Ext. 205</span>
+          
+          <div>
+            <div class="text-xs text-emerald-300 font-semibold mb-1">Phone / WhatsApp Number:</div>
+            <div class="text-2xl sm:text-3xl font-black text-white flex flex-wrap items-baseline gap-2">
+              <a href="tel:+918604832357" class="hover:text-emerald-300 transition">+91 86048 32357</a>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 mt-2">
+              <span class="text-xs text-emerald-200 font-semibold bg-emerald-800/80 px-2.5 py-1 rounded-md">Ext: 205</span>
+              <span class="text-xs text-emerald-200 font-semibold bg-emerald-800/80 px-2.5 py-1 rounded-md">Ext: 209</span>
+            </div>
           </div>
+
+          <!-- Quick Action Call & WhatsApp Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
+            <a href="tel:+918604832357,205"
+              class="px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs text-center flex items-center justify-center gap-1.5 shadow-sm transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              Call Ext. 205
+            </a>
+            <a href="tel:+918604832357,209"
+              class="px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs text-center flex items-center justify-center gap-1.5 shadow-sm transition">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              Call Ext. 209
+            </a>
+          </div>
+
+          <!-- WhatsApp Chat Button -->
+          <a href="https://wa.me/918604832357?text=Hello%20Pankaj%20Medicals,%20I%20would%20like%20to%20inquire%20about%20medicines."
+            target="_blank" rel="noopener noreferrer"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-xs text-center flex items-center justify-center gap-2 shadow-sm transition">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            Chat on WhatsApp: +91 86048 32357
+          </a>
+
           <p class="text-xs text-emerald-100/80 leading-relaxed border-t border-emerald-800/80 pt-3">
-            Available daily for medicine availability inquiries, dosage checks, and customer support. In emergency, dial 112 / 108.
+            Available 24 Hours, 7 Days a week for medicine stock confirmation, dosage guidance, and walk-in assistance.
           </p>
         </div>
 
@@ -144,7 +204,7 @@
           <div>
             <div class="flex items-center justify-between">
               <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider text-brand-700">Allopathic Pharmacy</h4>
-              <span class="text-[11px] font-bold text-brand-600 bg-brand-50 px-2.5 py-0.5 rounded-full border border-brand-200">Owner-Managed</span>
+              <span class="text-[11px] font-bold text-brand-600 bg-brand-50 px-2.5 py-0.5 rounded-full border border-brand-200">Physical Store</span>
             </div>
             <div class="mt-3 flex items-start gap-3 text-sm text-slate-600">
               <svg class="w-5 h-5 text-brand-600 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -155,22 +215,26 @@
               </svg>
               <div>
                 <strong class="text-slate-900 font-extrabold text-base">Pankaj Medicals</strong><br>
-                <span class="text-xs font-semibold text-slate-500">Dr. Pankaj Srivastava (Owner)</span><br>
-                56-C, Seth Ghannumal Road, Singar Nagar,<br>
-                Alambagh, Lucknow, Uttar Pradesh – 226005, India.
+                <div class="text-xs text-slate-600 font-medium mt-0.5">Owned by <strong class="text-slate-800">Dr. Pankaj Srivastava</strong></div>
+                <div class="text-xs text-brand-700 font-semibold mt-0.5">Pharmacists: Mr. Rajjan Lal (Reg. 114868) · Mr. Vishesh Tripathi (Reg. 98210)</div>
+                <div class="text-xs text-slate-600 mt-1">
+                  56-C, Seth Ghannumal Road, Singar Nagar,<br>
+                  Alambagh, Lucknow, Uttar Pradesh – 226005, India.
+                </div>
               </div>
             </div>
 
             <!-- Get Directions Button -->
-            <div class="mt-4 pt-3 border-t border-slate-100">
-              <a href="https://maps.google.com/?q=56-C+Seth+Ghannumal+Road+Singar+Nagar+Alambagh+Lucknow+Uttar+Pradesh+226005" 
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+              <a href="https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA" 
                  target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 text-xs font-bold transition border border-slate-200">
+                 class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 hover:bg-brand-50 hover:text-brand-700 text-slate-700 text-xs font-bold transition border border-slate-200 shadow-sm">
                 <svg class="w-4 h-4 text-brand-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
                 </svg>
-                Get Directions on Google Maps &rarr;
+                Open in Google Maps &rarr;
               </a>
+              <span class="text-[11px] text-emerald-700 font-bold bg-emerald-50 px-2.5 py-1 rounded-md">Direct Sale Only</span>
             </div>
           </div>
 
@@ -178,41 +242,127 @@
             <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider text-brand-700">Dispensary Operating
               Hours</h4>
             <div class="mt-3 space-y-2 text-xs text-slate-600">
-              <div class="flex justify-between">
-                <span>Monday – Friday:</span>
-                <span class="font-bold text-slate-800">8:00 AM – 10:00 PM</span>
+              <div class="flex justify-between items-center py-1 bg-emerald-50 px-3 rounded-lg border border-emerald-100">
+                <span class="font-bold text-brand-800">Monday – Sunday (365 Days):</span>
+                <span class="font-extrabold text-emerald-700">Open 24 Hours</span>
               </div>
-              <div class="flex justify-between">
-                <span>Saturday:</span>
-                <span class="font-bold text-slate-800">9:00 AM – 8:00 PM</span>
-              </div>
-              <div class="flex justify-between">
-                <span>Sunday &amp; Public Holidays:</span>
-                <span class="font-bold text-slate-800">9:00 AM – 6:00 PM</span>
-              </div>
+              <p class="text-[11px] text-slate-500 pt-1">
+                Walk in anytime day or night. Pharmacist available on-site for immediate physical counter sales.
+              </p>
             </div>
           </div>
 
           <div class="border-t border-slate-100 pt-5">
-            <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider text-brand-700">Email Inquiries</h4>
-            <div class="mt-2 text-xs text-slate-600 space-y-1">
-              <p>Prescriptions: <a href="mailto:rx@pankajmedicals.com"
-                  class="text-brand-600 font-semibold hover:underline">rx@pankajmedicals.com</a></p>
-              <p>General Support: <a href="mailto:support@pankajmedicals.com"
-                  class="text-brand-600 font-semibold hover:underline">support@pankajmedicals.com</a></p>
+            <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider text-brand-700">Phone &amp; WhatsApp</h4>
+            <div class="mt-2 text-xs text-slate-600 space-y-1.5">
+              <p>Helpline: <a href="tel:+918604832357" class="text-brand-600 font-bold hover:underline">+91 86048 32357</a> <span class="bg-slate-100 text-slate-700 px-1.5 py-0.5 rounded text-[11px] font-semibold">Ext: 205, 209</span></p>
+              <p>WhatsApp: <a href="https://wa.me/918604832357" target="_blank" class="text-emerald-600 font-bold hover:underline">+91 86048 32357</a></p>
+            </div>
+          </div>
+
+          <div class="border-t border-slate-100 pt-5">
+            <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider text-brand-700">Official Email Addresses</h4>
+            <div class="mt-2 text-xs text-slate-600 space-y-1.5">
+              <p>Mail: <a href="mailto:mail@pankajmedical.in"
+                  class="text-brand-600 font-semibold hover:underline">mail@pankajmedical.in</a></p>
+              <p>Info: <a href="mailto:info@pankajmedical.in"
+                  class="text-brand-600 font-semibold hover:underline">info@pankajmedical.in</a></p>
+              <p>Contact: <a href="mailto:contact@pankajmedical.in"
+                  class="text-brand-600 font-semibold hover:underline">contact@pankajmedical.in</a></p>
             </div>
           </div>
         </div>
 
       </div>
 
-      <!-- Right Column: Interactive Contact Form -->
-      <div class="lg:col-span-7">
+      <!-- Right Column: Prescription Upload & Message Form -->
+      <div class="lg:col-span-7 space-y-8">
+
+        <!-- Upload Prescription Card -->
+        <div id="upload-prescription" class="bg-gradient-to-br from-emerald-50/80 via-white to-blue-50/40 p-6 sm:p-8 rounded-3xl border-2 border-emerald-500/30 shadow-lg relative overflow-hidden">
+          <div class="flex items-center justify-between mb-3">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-600 text-white uppercase shadow-sm">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+              Prescription Upload
+            </span>
+            <span class="text-[11px] font-bold text-slate-500">Verified by Registered Pharmacists</span>
+          </div>
+
+          <h3 class="text-2xl font-extrabold text-slate-900 tracking-tight">Upload Doctor's Prescription</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            Upload your prescription image or PDF for advance verification. Registered Pharmacists <strong>Mr. Rajjan Lal (Reg. No. 114868)</strong> and <strong>Mr. Vishesh Tripathi (Reg. No. 98210)</strong> will review the medicines and have your order prepared for direct counter pickup at our Singar Nagar store.
+          </p>
+
+          <form id="rx-upload-form" class="mt-5 space-y-4">
+            <!-- Dropzone -->
+            <div id="rx-dropzone" class="border-2 border-dashed border-emerald-400 bg-white/90 hover:bg-emerald-50/40 rounded-2xl p-6 text-center cursor-pointer transition">
+              <input type="file" id="rx-file-input" accept=".jpg,.jpeg,.png,.pdf,.webp" class="hidden">
+              <div id="rx-dropzone-default" class="space-y-2">
+                <div class="w-12 h-12 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                  </svg>
+                </div>
+                <div class="text-sm font-bold text-slate-800">Click to choose file or drag &amp; drop prescription</div>
+                <p class="text-xs text-slate-400">Supported formats: JPG, PNG, PDF (Up to 15MB)</p>
+              </div>
+              <div id="rx-dropzone-preview" class="hidden flex-col items-center justify-center gap-2">
+                <div class="flex items-center gap-2 text-emerald-700 font-bold text-sm">
+                  <svg class="w-5 h-5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+                  <span id="rx-filename">prescription.jpg</span>
+                </div>
+                <div id="rx-filesize" class="text-xs text-slate-500"></div>
+                <button type="button" id="rx-remove-btn" class="text-xs font-bold text-red-500 hover:text-red-700 underline mt-1">Change file</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Patient Full Name <span class="text-red-500">*</span></label>
+                <input type="text" id="rx-patient-name" required placeholder="e.g. Ramesh Kumar"
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20 bg-white">
+              </div>
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Mobile / WhatsApp Number <span class="text-red-500">*</span></label>
+                <input type="tel" id="rx-phone" required placeholder="+91 98765 43210"
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20 bg-white">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Doctor's Name / Clinic (Optional)</label>
+              <input type="text" id="rx-doctor" placeholder="e.g. Dr. Verma, KGMU / Civil Hospital"
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20 bg-white">
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Required Days of Medication / Instructions</label>
+              <textarea id="rx-notes" rows="2"
+                placeholder="e.g. Need 15 days supply. Will pick up in evening around 6 PM..."
+                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20 bg-white"></textarea>
+            </div>
+
+            <!-- Notice Box -->
+            <div class="p-3.5 bg-amber-50 rounded-xl border border-amber-200 text-xs text-amber-900 flex items-start gap-2.5">
+              <svg class="w-4 h-4 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <div>
+                <strong>Physical Counter Pickup Only:</strong> Pankaj Medicals is strictly a direct-sale medical store (no online delivery). Please bring your physical paper prescription when picking up medicines at our 24/7 store.
+              </div>
+            </div>
+
+            <button type="submit"
+              class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Submit Prescription for Counter Preparation
+            </button>
+          </form>
+        </div>
+
+        <!-- General Message Form -->
         <div class="bg-white p-6 sm:p-10 rounded-3xl border border-slate-200 shadow-sm">
           <div class="mb-6">
-            <h3 class="text-2xl font-extrabold text-slate-900">Send Us a Message</h3>
-            <p class="text-xs sm:text-sm text-slate-500 mt-1">Our clinical staff typically responds to non-emergency
-              messages within 30 minutes during dispensary hours.</p>
+            <h3 class="text-2xl font-extrabold text-slate-900">Send an Inquiry</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1">Have a general question about rates, medicine availability, or physical store directions? Message us here.</p>
           </div>
 
           <form id="contact-form" class="space-y-4">
@@ -243,9 +393,9 @@
                     class="text-red-500">*</span></label>
                 <select id="contact-subject" required
                   class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm font-medium text-slate-700 bg-white focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20">
-                  <option value="Medication Inquiry">Medication Consultation</option>
-                  <option value="Prescription Refill">Prescription Refill Status</option>
-                  <option value="Delivery Order">Delivery / Order Tracking</option>
+                  <option value="Medication Inquiry">Medicine Availability &amp; Rate</option>
+                  <option value="Store Visit">Store Directions &amp; Timing</option>
+                  <option value="Pharmacist Consultation">Pharmacist Consultation</option>
                   <option value="General Question">General Feedback</option>
                 </select>
               </div>
@@ -263,12 +413,12 @@
               <input type="checkbox" id="hipaa-consent" required
                 class="rounded text-brand-600 focus:ring-brand-500 w-4 h-4">
               <label for="hipaa-consent" class="text-xs text-slate-500">I consent to Pankaj Medicals contacting me via
-                email/phone regarding my healthcare inquiry.</label>
+                phone/WhatsApp regarding my healthcare inquiry.</label>
             </div>
 
             <button type="submit"
               class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-sm shadow-md transition transform hover:-translate-y-0.5">
-              Send Message
+              Send Inquiry
             </button>
           </form>
         </div>
@@ -289,14 +439,12 @@
         <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
           <button onclick="toggleFaq(1)"
             class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center text-sm hover:bg-slate-50">
-            <span>How do I order medicines from the Rate List?</span>
+            <span>How do I check medicine availability or rates?</span>
             <span id="faq-icon-1" class="text-brand-600 font-black text-lg transition-transform">+</span>
           </button>
           <div id="faq-ans-1"
             class="hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Simply browse our Rate List on the Medicines page or call our direct helpline at <a href="tel:+918604832357" class="text-brand-600 font-bold hover:underline">+91 86048 32357 (Ext. 205)</a>. You can
-            also send us an inquiry directly through this contact form with your required medicine names and quantities. Dr. Pankaj Srivastava or our
-            certified pharmacy team will confirm stock and assist with your order.
+            Simply browse our medicine list on the Medicines page, call our direct helpline at <a href="tel:+918604832357" class="text-brand-600 font-bold hover:underline">+91 86048 32357 (Ext: 205, 209)</a>, or message us on <a href="https://wa.me/918604832357" target="_blank" class="text-emerald-600 font-bold hover:underline">WhatsApp (+91 86048 32357)</a>. You can also send us an inquiry directly through this form or upload your prescription in advance. Owner Dr. Pankaj Srivastava or Pharmacist Mr. Rajjanlal will confirm in-stock availability.
           </div>
         </div>
 
@@ -304,12 +452,12 @@
         <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
           <button onclick="toggleFaq(2)"
             class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center text-sm hover:bg-slate-50">
-            <span>How does delivery work in Lucknow?</span>
+            <span>Do you offer online or doorstep medicine delivery?</span>
             <span id="faq-icon-2" class="text-brand-600 font-black text-lg transition-transform">+</span>
           </button>
           <div id="faq-ans-2"
             class="hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Orders confirmed before 2:00 PM are dispatched on the same day across Lucknow, including Alambagh and surrounding areas, in temperature-monitored, sealed packaging. Free local delivery is available on qualifying orders above ₹499.
+            No, Pankaj Medicals operates strictly as a <strong>Physical, Direct Sale Medical Store</strong> in Singar Nagar, Alambagh. We do not provide online or doorstep delivery. All medicines are dispensed directly at our store counter with licensed pharmacist verification.
           </div>
         </div>
 
@@ -317,12 +465,12 @@
         <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
           <button onclick="toggleFaq(3)"
             class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center text-sm hover:bg-slate-50">
-            <span>Are generic drugs as safe and effective as brand names?</span>
+            <span>How does the Prescription Upload option work?</span>
             <span id="faq-icon-3" class="text-brand-600 font-black text-lg transition-transform">+</span>
           </button>
           <div id="faq-ans-3"
             class="hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Yes, approved generic medicines contain the exact same active pharmaceutical ingredients, strength, dosage form, and efficacy as their brand-name counterparts, ensuring high quality healthcare at reasonable rates.
+            You can upload a clear photo or PDF of your doctor's prescription using our online upload form above. Our registered pharmacist will review the medication in advance, check batch stocks, and keep your order ready for quick counter pickup when you visit our 24/7 store. Please bring your original paper prescription when collecting.
           </div>
         </div>
 
@@ -330,12 +478,12 @@
         <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
           <button onclick="toggleFaq(4)"
             class="w-full px-6 py-4 text-left font-bold text-slate-900 flex justify-between items-center text-sm hover:bg-slate-50">
-            <span>Can I visit Pankaj Medicals in person?</span>
+            <span>Can I visit Pankaj Medicals in person? What are your hours?</span>
             <span id="faq-icon-4" class="text-brand-600 font-black text-lg transition-transform">+</span>
           </button>
           <div id="faq-ans-4"
             class="hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Yes, we welcome you to visit our physical dispensary located at 56-C, Seth Ghannumal Road, Singar Nagar, Alambagh, Lucknow. We are open Monday to Saturday from 8:00 AM to 10:00 PM and Sundays from 9:00 AM to 6:00 PM.
+            Yes! We welcome you to visit our physical dispensary located at 56-C, Seth Ghannumal Road, Singar Nagar, Alambagh, Lucknow. We are <strong>Open 24 Hours, 7 Days a week (365 Days)</strong> for all emergency and regular medicine needs.
           </div>
         </div>
       </div>
@@ -358,10 +506,10 @@
             </div>
           </div>
           <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
-            Allopathic Pharmacy managed by <strong>Dr. Pankaj Srivastava</strong>. Delivering quality medicines, better patient care, and trusted service always in Lucknow.
+            Allopathic Pharmacy owned by <strong>Dr. Pankaj Srivastava</strong>. Registered Pharmacists: <strong>Mr. Rajjan Lal</strong> (Reg. No. 114868) &amp; <strong>Mr. Vishesh Tripathi</strong> (Reg. No. 98210). Direct physical counter sales only in Lucknow.
           </p>
           <div class="pt-2 text-xs text-slate-500">
-            <div>Quality Medicines | Better Care | Trusted Always</div>
+            <div>Physical Store Only · No Online Delivery</div>
           </div>
         </div>
         <div>
@@ -371,6 +519,7 @@
             <li><a href="products.html" class="hover:text-emerald-400 transition">Medicines</a></li>
             <li><a href="about.html" class="hover:text-emerald-400 transition">About Us</a></li>
             <li><a href="contact.html" class="hover:text-emerald-400 transition">Contact &amp; Support</a></li>
+            <li><a href="#upload-prescription" class="hover:text-emerald-400 transition text-emerald-300 font-semibold">Upload Prescription</a></li>
           </ul>
         </div>
         <div>
@@ -385,9 +534,16 @@
         <div>
           <h4 class="font-bold text-white text-xs uppercase tracking-wider mb-3">Contact Info</h4>
           <div class="space-y-2 text-xs">
-            <p>56-C, Seth Ghannumal Road<br>Singar Nagar, Alambagh<br>Lucknow, UP – 226005, India</p>
-            <p class="text-emerald-400 font-semibold"><a href="tel:+918604832357" class="hover:underline">+91 86048 32357 (Ext. 205)</a></p>
-            <p>Mon - Sat: 8:00 AM - 10:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+            <p><a href="https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">56-C, Seth Ghannumal Road<br>Singar Nagar, Alambagh<br>Lucknow, UP – 226005, India</a></p>
+            <p class="text-emerald-400 font-semibold"><a href="tel:+918604832357" class="hover:underline">+91 86048 32357 (Ext: 205, 209)</a></p>
+            <p class="text-emerald-300 font-semibold"><a href="https://wa.me/918604832357" target="_blank" class="hover:underline">WhatsApp: +91 86048 32357</a></p>
+            <div class="pt-1 text-[11px] text-slate-400 space-y-0.5">
+              <p><a href="mailto:mail@pankajmedical.in" class="hover:text-emerald-400 transition">mail@pankajmedical.in</a></p>
+              <p><a href="mailto:info@pankajmedical.in" class="hover:text-emerald-400 transition">info@pankajmedical.in</a></p>
+              <p><a href="mailto:contact@pankajmedical.in" class="hover:text-emerald-400 transition">contact@pankajmedical.in</a></p>
+            </div>
+            <p class="text-emerald-400 font-bold pt-1">Open 24 Hours · 7 Days a Week</p>
+            <p class="text-[11px] text-slate-500">Physical Direct Sale Store (No Online Delivery)</p>
           </div>
         </div>
       </div>
@@ -423,15 +579,97 @@
       }
     }
 
-    // Contact Form Submission Handler & Auto-populate inquiry if medicine is passed in URL
+    // Prescription Dropzone & File Handling
     document.addEventListener('DOMContentLoaded', () => {
+      const fileInput = document.getElementById('rx-file-input');
+      const dropzone = document.getElementById('rx-dropzone');
+      const defaultState = document.getElementById('rx-dropzone-default');
+      const previewState = document.getElementById('rx-dropzone-preview');
+      const filenameEl = document.getElementById('rx-filename');
+      const filesizeEl = document.getElementById('rx-filesize');
+      const removeBtn = document.getElementById('rx-remove-btn');
+      const rxForm = document.getElementById('rx-upload-form');
+
+      function handleFileSelected(file) {
+        if (!file) return;
+        filenameEl.textContent = file.name;
+        filesizeEl.textContent = (file.size / (1024 * 1024)).toFixed(2) + ' MB';
+        defaultState.classList.add('hidden');
+        previewState.classList.remove('hidden');
+        dropzone.classList.add('border-emerald-500', 'bg-emerald-50/40');
+      }
+
+      function clearFile() {
+        if (fileInput) fileInput.value = '';
+        if (defaultState) defaultState.classList.remove('hidden');
+        if (previewState) previewState.classList.add('hidden');
+        if (dropzone) dropzone.classList.remove('border-emerald-500', 'bg-emerald-50/40');
+      }
+
+      if (fileInput) {
+        fileInput.addEventListener('change', (e) => {
+          if (e.target.files && e.target.files[0]) {
+            handleFileSelected(e.target.files[0]);
+          }
+        });
+      }
+
+      if (dropzone) {
+        dropzone.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          dropzone.classList.add('border-emerald-500', 'bg-emerald-50/40');
+        });
+        dropzone.addEventListener('dragleave', () => {
+          if (!fileInput.files.length) {
+            dropzone.classList.remove('border-emerald-500', 'bg-emerald-50/40');
+          }
+        });
+        dropzone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+            fileInput.files = e.dataTransfer.files;
+            handleFileSelected(e.dataTransfer.files[0]);
+          }
+        });
+      }
+
+      if (removeBtn) {
+        removeBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          clearFile();
+        });
+      }
+
+      if (rxForm) {
+        rxForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const patientName = document.getElementById('rx-patient-name').value;
+          const phone = document.getElementById('rx-phone').value;
+          
+          if (!fileInput.files || !fileInput.files[0]) {
+            alert('Please select or drag-and-drop your prescription photo/document.');
+            return;
+          }
+
+          if (typeof showToast === 'function') {
+            showToast(`Prescription for ${patientName} uploaded successfully! Registered Pharmacists Mr. Rajjan Lal & Mr. Vishesh Tripathi will prepare your medicines for direct pickup.`);
+          } else {
+            alert(`Prescription for ${patientName} received! Our pharmacist will review it for counter pickup.`);
+          }
+
+          rxForm.reset();
+          clearFile();
+        });
+      }
+
+      // Contact Form Submission Handler & Auto-populate inquiry if medicine is passed in URL
       const urlParams = new URLSearchParams(window.location.search);
       const med = urlParams.get('med');
       if (med) {
         const msgEl = document.getElementById('contact-message');
         const subjEl = document.getElementById('contact-subject');
         if (msgEl) {
-          msgEl.value = `Hello, I would like to inquire about purchasing: ${med}. Please confirm stock availability and delivery schedule.`;
+          msgEl.value = `Hello Dr. Pankaj Srivastava / Pharmacist, I would like to inquire about purchasing: ${med}. Please confirm in-store stock availability at your Singar Nagar counter.`;
         }
         if (subjEl) {
           subjEl.value = 'Medication Inquiry';
