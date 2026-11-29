@@ -135,8 +135,8 @@
         <div>
           <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Authentic Pharmacy Inventory</span>
           <h1 class="text-3xl font-extrabold tracking-tight mt-1">Official Medicine Catalog</h1>
-          <p class="text-emerald-200 text-xs sm:text-sm mt-1">Verified medicine list with manufacturer MRP and clinical
-            medication uses.</p>
+          <p class="text-emerald-200 text-xs sm:text-sm mt-1">Complete 120-medicine catalog with transparent NET Rates
+            and official MRP.</p>
         </div>
         <!-- Dual View Toggle -->
         <div
@@ -165,6 +165,61 @@
   <!-- Filter & Catalog Section -->
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-1 w-full">
 
+    <!-- QR Code & PDF Rate List Download Banner -->
+    <div
+      class="bg-emerald-950 text-white rounded-3xl p-5 sm:p-7 mb-8 shadow-xl border border-emerald-500/30 flex flex-col lg:flex-row items-center justify-between gap-6 relative overflow-hidden">
+      <div class="flex items-center gap-4 sm:gap-6 w-full lg:w-auto">
+        <!-- QR Code Preview with click to enlarge -->
+        <button type="button" onclick="openQrModal()" title="Click to view full-size printable QR standee"
+          class="relative group cursor-pointer shrink-0 bg-white p-2.5 rounded-2xl shadow-xl border-2 border-emerald-400 hover:border-emerald-300 transition transform hover:scale-105 focus:outline-none">
+          <img src="images/qr-code-rate-list.png" alt="Scan QR for Medicine Rate List PDF"
+            class="w-20 h-20 sm:w-24 sm:h-24 object-contain rounded-lg">
+          <span
+            class="absolute -bottom-2 -right-1 bg-emerald-500 text-slate-950 font-black text-[9px] uppercase px-2 py-0.5 rounded-full shadow-md flex items-center gap-1">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7" />
+            </svg>
+            Scan QR
+          </span>
+        </button>
+
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span
+              class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-400 text-slate-950 uppercase tracking-wide">
+              Official PDF Rate List
+            </span>
+            <span
+              class="text-xs text-emerald-300 font-bold bg-emerald-950/80 px-2.5 py-0.5 rounded-full border border-emerald-500/30">
+              120 Medicines (NET &amp; MRP)
+            </span>
+          </div>
+          <h2 class="text-xl sm:text-2xl font-black text-white mt-1.5 tracking-tight">
+            Scan QR Code or Download Medicine Rate List (PDF)
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mt-1 leading-relaxed">
+            Scan with your mobile camera to instantly view and save our complete 4-page verified dispensary rate list
+            with <strong>NET Rates</strong>, official <strong>MRP</strong>, and savings on your phone.
+          </p>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto justify-start lg:justify-end shrink-0">
+        <a href="docs/Pankaj_Medicals_Medicine_Rate_List.pdf" download="Pankaj_Medicals_Medicine_Rate_List.pdf"
+          target="_blank"
+          class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs shadow-lg shadow-emerald-500/20 transition transform hover:-translate-y-0.5">
+          <svg class="w-4 h-4 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"
+              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          Download PDF Rate List
+        </a>
+
+      </div>
+    </div>
+
     <!-- Controls Bar -->
     <div class="bg-white p-4 sm:p-6 rounded-2xl border border-slate-200 shadow-sm mb-8 space-y-4">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
@@ -184,9 +239,9 @@
         <div class="md:col-span-3">
           <select id="sort-select"
             class="w-full py-2.5 px-3 rounded-xl border border-slate-200 text-sm font-medium text-slate-700 bg-white focus:border-brand-500 focus:outline-none">
-            <option value="default">Sort by: Default (S.No 1-17)</option>
-            <option value="price-low">Price (MRP): Low to High</option>
-            <option value="price-high">Price (MRP): High to Low</option>
+            <option value="default">Sort by: Rate List S.No (1-120)</option>
+            <option value="price-low">NET Rate: Low to High</option>
+            <option value="price-high">NET Rate: High to Low</option>
             <option value="name">Medicine Name (A - Z)</option>
           </select>
         </div>
@@ -206,7 +261,7 @@
         <span class="text-slate-400 font-semibold mr-1 shrink-0">Filter By:</span>
         <button data-cat="all"
           class="cat-pill px-3.5 py-1.5 rounded-full font-bold bg-brand-600 text-white shrink-0 transition">All
-          (17)</button>
+          (120)</button>
         <button data-cat="prescription"
           class="cat-pill px-3.5 py-1.5 rounded-full font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0 transition">Prescription
           Rx</button>
@@ -218,16 +273,19 @@
           &amp; Respiratory</button>
         <button data-cat="vitamins"
           class="cat-pill px-3.5 py-1.5 rounded-full font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0 transition">Vitamins
-          &amp; Tonics</button>
+          &amp; Supplements</button>
         <button data-cat="skincare"
           class="cat-pill px-3.5 py-1.5 rounded-full font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0 transition">Skin
           &amp; Oral Care</button>
+        <button data-cat="devices"
+          class="cat-pill px-3.5 py-1.5 rounded-full font-medium bg-slate-100 text-slate-700 hover:bg-slate-200 shrink-0 transition">Devices
+          &amp; First Aid</button>
       </div>
     </div>
 
     <!-- Results count & Active filter indicator -->
     <div class="flex items-center justify-between text-xs text-slate-500 mb-6 px-1">
-      <div>Showing <span id="products-count" class="font-bold text-slate-800">17</span> medicines from rate list</div>
+      <div>Showing <span id="products-count" class="font-bold text-slate-800">120</span> medicines from rate list</div>
       <div id="filter-status" class="italic text-slate-400">All categories</div>
     </div>
 
@@ -259,7 +317,8 @@
       <div class="p-4 bg-slate-100/70 border-b border-slate-200 flex items-center justify-between">
         <div class="flex items-center gap-2">
           <span class="w-2.5 h-2.5 rounded-full bg-brand-600"></span>
-          <h3 class="font-extrabold text-sm text-slate-900 tracking-wide uppercase">Medicine Rate List</h3>
+          <h3 class="font-extrabold text-sm text-slate-900 tracking-wide uppercase">Medicine Rate List (NET Rate &amp;
+            MRP)</h3>
         </div>
         <span class="text-xs text-slate-500 font-medium">All prices in Indian Rupees (₹)</span>
       </div>
@@ -269,7 +328,9 @@
             <tr class="bg-slate-50 text-slate-600 font-bold border-b border-slate-200">
               <th class="py-3 px-4 w-14 text-center">S.NO.</th>
               <th class="py-3 px-4">MEDICINE NAME</th>
+              <th class="py-3 px-4 text-emerald-800 bg-emerald-50/70">NET RATE</th>
               <th class="py-3 px-4">MRP</th>
+              <th class="py-3 px-4 text-emerald-700">SAVINGS</th>
               <th class="py-3 px-4">USES OF MEDICATION</th>
               <th class="py-3 px-4 text-center">ACTION</th>
             </tr>
@@ -278,6 +339,33 @@
             <!-- Table rows injected via JS -->
           </tbody>
         </table>
+      </div>
+    </div>
+
+    <!-- Pagination Container -->
+    <div id="pagination-container"
+      class="mt-8 pt-6 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-xs text-slate-500 font-medium">
+        Showing <span id="pagination-start" class="font-extrabold text-slate-900">1</span> to <span id="pagination-end"
+          class="font-extrabold text-slate-900">16</span> of <span id="pagination-total"
+          class="font-extrabold text-slate-900">120</span> medicines
+      </div>
+
+      <!-- Page Buttons -->
+      <div id="pagination-buttons" class="flex items-center gap-1.5 flex-wrap justify-center">
+        <!-- Dynamically injected page numbers and Prev/Next -->
+      </div>
+
+      <!-- Page Size Selector -->
+      <div class="flex items-center gap-2 text-xs text-slate-600">
+        <span>Show per page:</span>
+        <select id="items-per-page-select" onchange="changeItemsPerPage(this.value)"
+          class="py-1.5 px-3 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 bg-white focus:outline-none focus:border-brand-500 cursor-pointer shadow-sm">
+          <option value="16" selected>16 items</option>
+          <option value="32">32 items</option>
+          <option value="48">48 items</option>
+          <option value="all">View All (120)</option>
+        </select>
       </div>
     </div>
 
@@ -314,7 +402,9 @@
             </div>
           </div>
           <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
-            Allopathic Pharmacy owned by <strong>Dr. Pankaj Srivastava</strong>. Registered Pharmacists: <strong>Mr. Rajjan Lal</strong> (Reg. No. 114868) &amp; <strong>Mr. Vishesh Tripathi</strong> (Reg. No. 98210). Providing direct transparent MRP on verified medicines at our Singar Nagar counter.
+            Allopathic Pharmacy owned by <strong>Dr. Pankaj Srivastava</strong>. Registered Pharmacists: <strong>Mr.
+              Rajjan Lal</strong> (Reg. No. 114868) &amp; <strong>Mr. Vishesh Tripathi</strong> (Reg. No. 98210).
+            Providing direct transparent MRP on verified medicines at our Singar Nagar counter.
           </p>
           <div class="pt-2 text-xs text-slate-500">
             <div>Physical Store Only · No Online Delivery</div>
@@ -350,6 +440,8 @@
             <p><a href="https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA" target="_blank" rel="noopener noreferrer"
                 class="hover:text-emerald-400 transition">56-C, Seth Ghannumal Road<br>Singar Nagar,
                 Alambagh<br>Lucknow, UP – 226005, India</a></p>
+            <p class="text-emerald-400 font-semibold"><a href="tel:05224010637" class="hover:underline">Phone:
+                0522-4010637</a></p>
             <p class="text-emerald-400 font-semibold"><a href="tel:+918604832357" class="hover:underline">+91 86048
                 32357 (Ext: 205, 219)</a></p>
             <p class="text-emerald-300 font-semibold"><a href="https://wa.me/918604832357" target="_blank"
@@ -368,7 +460,14 @@
         </div>
       </div>
       <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>&copy; 2026 Pankaj Medicals. All rights reserved.</p>
+        <div>
+          <p>&copy; 2026 Pankaj Medicals. All rights reserved.</p>
+          <p class="text-[11px] text-slate-400 mt-1 font-mono">
+            GSTIN: <span class="text-slate-300 font-semibold">09AHYPS0236R1Z8</span> &bull;
+            D.L. No. 1: <span class="text-slate-300 font-semibold">UP322000004253</span> &bull;
+            D.L. No. 2: <span class="text-slate-300 font-semibold">UP322100004248</span>
+          </p>
+        </div>
         <p class="text-[11px] text-center md:text-right max-w-md text-slate-500">
           Disclaimer: Information on this site is provided for informational purposes and is not a substitute for
           professional medical advice.
@@ -376,6 +475,82 @@
       </div>
     </div>
   </footer>
+
+  <!-- Official Store Counter QR Standee Modal -->
+  <div id="qr-modal"
+    class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div
+      class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-slate-200 relative transform transition-all text-center">
+      <!-- Close Button -->
+      <button onclick="closeQrModal()"
+        class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 bg-slate-100 hover:bg-slate-200 p-2 rounded-full transition focus:outline-none">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Printable Standee Container -->
+      <div id="printable-standee" class="p-4 sm:p-6 bg-slate-50/50 rounded-2xl border-2 border-emerald-500/30">
+        <!-- Brand Header -->
+        <div class="flex items-center justify-center gap-3 mb-2">
+          <img src="images/logo.jpg" alt="Pankaj Medicals Logo" class="h-14 w-auto object-contain">
+        </div>
+        <div class="text-[11px] font-bold text-emerald-700 tracking-wider uppercase mb-3">In Association with PANKAJ ENT
+          HOSPITAL</div>
+
+        <!-- Standee Heading -->
+        <div class="bg-[#004289] text-white py-2 px-4 rounded-xl mb-4 shadow-sm">
+          <h3 class="text-sm sm:text-base font-black tracking-wide uppercase">OFFICIAL MEDICINE RATE LIST</h3>
+          <p class="text-[10px] text-emerald-300 font-semibold">120 Verified Medicines · NET Rate &amp; MRP</p>
+        </div>
+
+        <!-- QR Code Image -->
+        <div class="inline-block p-3 bg-white rounded-2xl shadow-md border-2 border-slate-200 mb-3">
+          <img src="images/qr-code-rate-list.png" alt="Scan QR Code for Medicine Rate List PDF"
+            class="w-48 h-48 sm:w-56 sm:h-56 object-contain mx-auto">
+        </div>
+
+        <p class="text-xs font-extrabold text-slate-800">
+          Scan with any Smartphone Camera
+        </p>
+        <p class="text-[11px] text-slate-500 max-w-xs mx-auto mt-0.5">
+          Instantly opens &amp; downloads the complete 4-page verified dispensary rate list with NET Rates and MRP.
+        </p>
+
+        <!-- Store Credentials Footer in Standee -->
+        <div class="mt-4 pt-3 border-t border-slate-200 text-[10px] text-slate-600 space-y-0.5">
+          <p class="font-extrabold text-slate-800">Pankaj Medicals · Singar Nagar, Alambagh, Lucknow</p>
+          <p>Phone: <strong>0522-4010637</strong> · Helpline: <strong>+91 86048 32357 (Ext: 205, 219)</strong></p>
+          <p class="font-mono text-slate-500">GST: 09AHYPS0236R1Z8 · D.L.: UP322000004253 / UP322100004248</p>
+        </div>
+      </div>
+
+      <!-- Action Buttons below Standee -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <a href="docs/Pankaj_Medicals_Medicine_Rate_List.pdf" download="Pankaj_Medicals_Medicine_Rate_List.pdf"
+          target="_blank"
+          class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md transition flex items-center gap-2">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          Download PDF Now
+        </a>
+        <button onclick="window.print()"
+          class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs shadow-md transition flex items-center gap-2">
+          <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          Print Standee
+        </button>
+        <button onclick="closeQrModal()"
+          class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs transition">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- Scripts -->
   <script src="js/products-data.js"></script>
@@ -388,12 +563,39 @@
     let currentSort = 'default';
     let otcOnly = false;
     let currentView = 'grid'; // 'grid' or 'table'
+    let currentPage = 1;
+    let itemsPerPage = 16; // default 16 items per page
 
     const urlParams = new URLSearchParams(window.location.search);
     const catParam = urlParams.get('cat');
     if (catParam) {
       activeCategory = catParam;
     }
+
+    function openQrModal() {
+      const modal = document.getElementById('qr-modal');
+      if (modal) modal.classList.remove('hidden');
+    }
+
+    function closeQrModal() {
+      const modal = document.getElementById('qr-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    // Close modal on click outside
+    window.addEventListener('click', (e) => {
+      const modal = document.getElementById('qr-modal');
+      if (e.target === modal) {
+        closeQrModal();
+      }
+    });
+
+    // Close on Escape key
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeQrModal();
+      }
+    });
 
     function setViewMode(mode) {
       currentView = mode;
@@ -413,6 +615,124 @@
         gridEl.classList.add('hidden');
         tableWrapper.classList.remove('hidden');
       }
+    }
+
+    function changePage(newPage) {
+      const filtered = getFilteredProducts();
+      const totalPages = Math.ceil(filtered.length / itemsPerPage) || 1;
+      if (newPage < 1 || newPage > totalPages) return;
+      currentPage = newPage;
+      renderProducts();
+
+      // Smooth scroll back up to the product catalog view
+      const target = document.getElementById('products-grid') || document.getElementById('products-table-wrapper');
+      if (target) {
+        const yOffset = -100;
+        const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+      }
+    }
+
+    function changeItemsPerPage(val) {
+      itemsPerPage = val === 'all' ? 9999 : parseInt(val, 10);
+      currentPage = 1;
+      renderProducts();
+    }
+
+    function renderPagination(totalItems) {
+      const container = document.getElementById('pagination-container');
+      const startEl = document.getElementById('pagination-start');
+      const endEl = document.getElementById('pagination-end');
+      const totalEl = document.getElementById('pagination-total');
+      const buttonsEl = document.getElementById('pagination-buttons');
+
+      if (!container || !buttonsEl) return;
+
+      if (totalItems === 0) {
+        container.classList.add('hidden');
+        return;
+      }
+      container.classList.remove('hidden');
+
+      const totalPages = Math.ceil(totalItems / itemsPerPage) || 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      const startIndex = (currentPage - 1) * itemsPerPage;
+      const endIndex = Math.min(startIndex + itemsPerPage, totalItems);
+
+      if (startEl) startEl.textContent = totalItems === 0 ? 0 : startIndex + 1;
+      if (endEl) endEl.textContent = endIndex;
+      if (totalEl) totalEl.textContent = totalItems;
+
+      let html = '';
+
+      // Prev Button
+      const isFirst = currentPage === 1;
+      html += `
+        <button onclick="changePage(${currentPage - 1})" ${isFirst ? 'disabled' : ''}
+          class="px-3 py-1.5 rounded-xl text-xs font-bold border border-slate-200 transition flex items-center gap-1 ${isFirst ? 'bg-slate-50 text-slate-300 cursor-not-allowed border-slate-100' : 'bg-white hover:bg-slate-100 text-slate-700 shadow-sm'
+        }">
+          &larr; Prev
+        </button>
+      `;
+
+      // Smart windowed page numbers
+      const maxButtons = 7;
+      let startPage = 1;
+      let endPage = totalPages;
+
+      if (totalPages > maxButtons) {
+        if (currentPage <= 4) {
+          startPage = 1;
+          endPage = 5;
+        } else if (currentPage >= totalPages - 3) {
+          startPage = totalPages - 4;
+          endPage = totalPages;
+        } else {
+          startPage = currentPage - 1;
+          endPage = currentPage + 1;
+        }
+      }
+
+      if (startPage > 1) {
+        html += `<button onclick="changePage(1)" class="w-8 h-8 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 shadow-sm transition">1</button>`;
+        if (startPage > 2) {
+          html += `<span class="px-1 text-slate-400 font-bold text-xs">...</span>`;
+        }
+      }
+
+      for (let p = startPage; p <= endPage; p++) {
+        const isActive = p === currentPage;
+        html += `
+          <button onclick="changePage(${p})"
+            class="w-8 h-8 rounded-xl text-xs font-bold transition ${isActive
+            ? 'bg-brand-600 text-white shadow-md shadow-brand-600/30'
+            : 'bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 shadow-sm'
+          }">
+            ${p}
+          </button>
+        `;
+      }
+
+      if (endPage < totalPages) {
+        if (endPage < totalPages - 1) {
+          html += `<span class="px-1 text-slate-400 font-bold text-xs">...</span>`;
+        }
+        html += `<button onclick="changePage(${totalPages})" class="w-8 h-8 rounded-xl text-xs font-bold border border-slate-200 bg-white text-slate-700 hover:bg-slate-100 shadow-sm transition">${totalPages}</button>`;
+      }
+
+      // Next Button
+      const isLast = currentPage === totalPages;
+      html += `
+        <button onclick="changePage(${currentPage + 1})" ${isLast ? 'disabled' : ''}
+          class="px-3 py-1.5 rounded-xl text-xs font-bold border border-slate-200 transition flex items-center gap-1 ${isLast ? 'bg-slate-50 text-slate-300 cursor-not-allowed border-slate-100' : 'bg-white hover:bg-slate-100 text-slate-700 shadow-sm'
+        }">
+          Next &rarr;
+        </button>
+      `;
+
+      buttonsEl.innerHTML = html;
     }
 
     function getFilteredProducts() {
@@ -464,8 +784,9 @@
       if (!grid || !tableBody) return;
 
       const filtered = getFilteredProducts();
+      const totalItems = filtered.length;
 
-      countEl.textContent = filtered.length;
+      countEl.textContent = totalItems;
       if (activeCategory === 'all') {
         filterStatus.textContent = 'All categories';
       } else {
@@ -476,12 +797,13 @@
       const loader = document.getElementById('products-loading');
       if (loader) loader.classList.add('hidden');
 
-      if (filtered.length === 0) {
+      if (totalItems === 0) {
         grid.innerHTML = '';
         tableBody.innerHTML = '';
         emptyMsg.classList.remove('hidden');
         grid.classList.add('hidden');
         tableWrapper.classList.add('hidden');
+        renderPagination(0);
         return;
       }
 
@@ -494,8 +816,17 @@
         tableWrapper.classList.remove('hidden');
       }
 
-      // 1. Render Grid Cards
-      grid.innerHTML = filtered.map(item => {
+      // Calculate pagination slice
+      const totalPages = Math.ceil(totalItems / itemsPerPage) || 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+
+      const startIndex = (currentPage - 1) * itemsPerPage;
+      const endIndex = Math.min(startIndex + itemsPerPage, totalItems);
+      const pageItems = filtered.slice(startIndex, endIndex);
+
+      // 1. Render Grid Cards for current page
+      grid.innerHTML = pageItems.map(item => {
         return `
           <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-lg transition flex flex-col group relative">
             <!-- S.No Badge -->
@@ -540,14 +871,22 @@
               </div>
 
               <!-- Price & Add Action -->
-              <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+              <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between gap-2">
                 <div>
-                  <div class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider">MRP</div>
-                  <div class="flex items-baseline gap-1.5">
-                    <span class="text-xl font-black text-slate-900">₹${item.price.toFixed(2)}</span>
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-800 bg-emerald-100/90 px-1.5 py-0.5 rounded border border-emerald-200">
+                      NET RATE
+                    </span>
+                    <span class="text-xs font-bold text-slate-500">
+                      MRP ₹${item.mrp.toFixed(2)}
+                    </span>
+                  </div>
+                  <div class="flex items-baseline gap-1.5 mt-1">
+                    <span class="text-2xl font-black text-emerald-800">₹${item.netRate.toFixed(2)}</span>
+                    ${item.discount > 0 ? `<span class="text-[10px] font-extrabold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200/80">${item.discount}% OFF</span>` : ''}
                   </div>
                 </div>
-                <a href="contact.html?med=${encodeURIComponent(item.name)}" class="px-4 py-2 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-brand-600/20 active:scale-95">
+                <a href="contact.html?med=${encodeURIComponent(item.name)}" class="px-3.5 py-2 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-xs font-bold transition flex items-center gap-1.5 shadow-md shadow-brand-600/20 active:scale-95 shrink-0">
                   Inquire
                 </a>
               </div>
@@ -556,8 +895,8 @@
         `;
       }).join('');
 
-      // 2. Render Table Body (Matching Rate List)
-      tableBody.innerHTML = filtered.map(item => {
+      // 2. Render Table Body for current page
+      tableBody.innerHTML = pageItems.map(item => {
         return `
           <tr class="hover:bg-slate-50 transition">
             <td class="py-3 px-4 font-bold text-slate-500 text-center">#${item.sno}</td>
@@ -577,7 +916,15 @@
                 </div>
               </div>
             </td>
-            <td class="py-3 px-4 font-extrabold text-slate-900 text-sm whitespace-nowrap">₹${item.price.toFixed(2)}</td>
+            <td class="py-3 px-4 font-extrabold text-emerald-800 text-sm whitespace-nowrap bg-emerald-50/40">
+              ₹${item.netRate.toFixed(2)}
+            </td>
+            <td class="py-3 px-4 font-bold text-slate-700 text-xs whitespace-nowrap">
+              ₹${item.mrp.toFixed(2)}
+            </td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              ${item.discount > 0 ? `<span class="bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded text-[11px] font-extrabold">${item.discount}% OFF</span>` : `<span class="text-slate-400 text-xs">-</span>`}
+            </td>
             <td class="py-3 px-4 text-slate-600 text-xs font-medium max-w-xs">
               <span class="text-slate-700 font-medium block">${item.uses}</span>
               ${item.composition ? `<span class="text-[10px] text-slate-400 block mt-0.5 italic line-clamp-1">${item.composition}</span>` : ''}
@@ -590,6 +937,9 @@
           </tr>
         `;
       }).join('');
+
+      // Render Pagination controls
+      renderPagination(totalItems);
     }
 
     function resetFilters() {
@@ -597,6 +947,7 @@
       searchQuery = '';
       currentSort = 'default';
       otcOnly = false;
+      currentPage = 1;
       document.getElementById('search-input').value = '';
       document.getElementById('sort-select').value = 'default';
       document.getElementById('otc-only-checkbox').checked = false;
@@ -634,6 +985,7 @@
       document.querySelectorAll('.cat-pill').forEach(btn => {
         btn.addEventListener('click', () => {
           activeCategory = btn.getAttribute('data-cat');
+          currentPage = 1;
           updateCatButtons();
           renderProducts();
         });
@@ -643,6 +995,7 @@
       if (searchInput) {
         searchInput.addEventListener('input', (e) => {
           searchQuery = e.target.value;
+          currentPage = 1;
           renderProducts();
         });
       }
@@ -651,6 +1004,7 @@
       if (sortSelect) {
         sortSelect.addEventListener('change', (e) => {
           currentSort = e.target.value;
+          currentPage = 1;
           renderProducts();
         });
       }
@@ -659,6 +1013,7 @@
       if (otcCheckbox) {
         otcCheckbox.addEventListener('change', (e) => {
           otcOnly = e.target.checked;
+          currentPage = 1;
           renderProducts();
         });
       }

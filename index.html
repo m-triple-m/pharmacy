@@ -233,6 +233,19 @@
               </div>
             </div>
           </div>
+
+          <!-- Official Licensing Badges -->
+          <div class="pt-3 flex flex-wrap items-center justify-center lg:justify-start gap-2 text-[11px] font-semibold text-slate-500">
+            <span class="inline-flex items-center gap-1 bg-slate-100 px-2 py-0.5 rounded text-slate-700">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> GST: <strong class="font-mono text-slate-900">09AHYPS0236R1Z8</strong>
+            </span>
+            <span class="inline-flex items-center gap-1 bg-slate-100 px-2 py-0.5 rounded text-slate-700">
+              D.L.: <strong class="font-mono text-slate-900">UP322000004253 / UP322100004248</strong>
+            </span>
+            <span class="inline-flex items-center gap-1 bg-emerald-50 px-2 py-0.5 rounded text-emerald-800 border border-emerald-200">
+              Tel: <a href="tel:05224010637" class="font-mono font-bold hover:underline">0522-4010637</a>
+            </span>
+          </div>
         </div>
 
         <!-- Hero Image -->
@@ -240,12 +253,12 @@
           <div
             class="relative mx-auto max-w-md lg:max-w-none rounded-3xl overflow-hidden shadow-2xl shadow-emerald-900/15 border-4 border-white bg-white group">
             <div class="relative overflow-hidden rounded-[20px]">
-              <img src="images/store-counter.jpg" alt="Pankaj Medicals Store Counter - Singar Nagar, Alambagh, Lucknow"
-                class="w-full h-auto max-h-[540px] object-cover object-center transform group-hover:scale-105 transition duration-500">
+              <img src="images/storefront.jpg" alt="Pankaj Medicals Store Front & Pankaj ENT Hospital - Singar Nagar, Alambagh, Lucknow"
+                class="w-full h-auto max-h-[580px] object-cover object-center transform group-hover:scale-105 transition duration-500">
               <div
                 class="absolute top-4 left-4 bg-slate-900/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-full border border-white/20 flex items-center gap-2 shadow-md">
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                Pankaj Medicals Dispensary Counter
+                Pankaj Medicals Store Front
               </div>
             </div>
           </div>
@@ -417,14 +430,22 @@
   <!-- Featured Best Sellers Grid -->
   <section class="py-16 bg-white border-y border-slate-200/60">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
         <div>
           <span class="text-xs font-bold uppercase tracking-wider text-brand-600">Verified Pricing</span>
           <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Featured Medicines</h2>
+          <p class="text-xs text-slate-500 mt-1">Direct dispensary counter pricing with NET Rate &amp; MRP</p>
         </div>
-        <a href="products.html" class="inline-flex items-center text-sm font-bold text-brand-600 hover:text-brand-700">
-          View All 17 Medicines &rarr;
-        </a>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="docs/Pankaj_Medicals_Medicine_Rate_List.pdf" download="Pankaj_Medicals_Medicine_Rate_List.pdf" target="_blank"
+            class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold hover:bg-emerald-100 transition shadow-sm">
+            <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download PDF Rate List
+          </a>
+          <a href="products.html" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold transition shadow-sm">
+            <span>View All 120 Medicines</span> &rarr;
+          </a>
+        </div>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -450,13 +471,19 @@
                 Uses: Treatment of Hypothyroidism
               </div>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between gap-2">
               <div>
-                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
-                <span class="text-lg font-black text-slate-900">₹186.60</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[9px] font-extrabold uppercase text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">NET</span>
+                  <span class="text-xs font-bold text-slate-500">MRP ₹186.60</span>
+                </div>
+                <div class="flex items-baseline gap-1 mt-0.5">
+                  <span class="text-xl font-black text-emerald-800">₹149.38</span>
+                  <span class="text-[10px] font-extrabold text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded">20% OFF</span>
+                </div>
               </div>
               <a href="contact.html?med=TAB.THYRONORM%2025MCG"
-                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                class="px-3 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm shrink-0">
                 Inquire
               </a>
             </div>
@@ -489,13 +516,19 @@
                 Uses: Antipyretic, Analgesic
               </div>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between gap-2">
               <div>
-                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
-                <span class="text-lg font-black text-slate-900">₹150.85</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[9px] font-extrabold uppercase text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">NET</span>
+                  <span class="text-xs font-bold text-slate-500">MRP ₹150.85</span>
+                </div>
+                <div class="flex items-baseline gap-1 mt-0.5">
+                  <span class="text-xl font-black text-emerald-800">₹120.68</span>
+                  <span class="text-[10px] font-extrabold text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded">20% OFF</span>
+                </div>
               </div>
               <a href="contact.html?med=TAB.ZERODOL%20SP"
-                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                class="px-3 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm shrink-0">
                 Inquire
               </a>
             </div>
@@ -524,13 +557,19 @@
                 Uses: Antioxidant (Ascorbic acid)
               </div>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between gap-2">
               <div>
-                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
-                <span class="text-lg font-black text-slate-900">₹24.68</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[9px] font-extrabold uppercase text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">NET</span>
+                  <span class="text-xs font-bold text-slate-500">MRP ₹24.68</span>
+                </div>
+                <div class="flex items-baseline gap-1 mt-0.5">
+                  <span class="text-xl font-black text-emerald-800">₹19.80</span>
+                  <span class="text-[10px] font-extrabold text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded">20% OFF</span>
+                </div>
               </div>
               <a href="contact.html?med=TAB.LIMCEE%20500MG"
-                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                class="px-3 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm shrink-0">
                 Inquire
               </a>
             </div>
@@ -563,17 +602,56 @@
                 Uses: Osteoarthritis, Joint Pain
               </div>
             </div>
-            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-end justify-between gap-2">
               <div>
-                <span class="text-[10px] font-semibold text-slate-400 uppercase tracking-wider block">MRP</span>
-                <span class="text-lg font-black text-slate-900">₹448.41</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="text-[9px] font-extrabold uppercase text-emerald-800 bg-emerald-100 px-1.5 py-0.5 rounded">NET</span>
+                  <span class="text-xs font-bold text-slate-500">MRP ₹448.41</span>
+                </div>
+                <div class="flex items-baseline gap-1 mt-0.5">
+                  <span class="text-xl font-black text-emerald-800">₹358.74</span>
+                  <span class="text-[10px] font-extrabold text-emerald-600 bg-emerald-50 px-1 py-0.2 rounded">20% OFF</span>
+                </div>
               </div>
               <a href="contact.html?med=TAB.DURAJOINT%20GM"
-                class="px-3.5 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm">
+                class="px-3 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-lg text-xs font-bold transition flex items-center gap-1 shadow-sm shrink-0">
                 Inquire
               </a>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- QR Code & PDF Rate List Download Banner on Homepage -->
+      <div class="mt-12 p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-emerald-950 via-slate-900 to-brand-950 text-white shadow-xl border border-emerald-500/30 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="flex items-center gap-4 sm:gap-5">
+          <a href="docs/Pankaj_Medicals_Medicine_Rate_List.pdf" target="_blank" class="shrink-0 bg-white p-2.5 rounded-2xl shadow-lg border-2 border-emerald-400 block group hover:scale-105 transition">
+            <img src="images/qr-code-rate-list.png" alt="Scan QR for Medicine Rate List PDF" class="w-20 h-20 sm:w-24 sm:h-24 object-contain rounded-lg">
+          </a>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-400 text-slate-950 uppercase tracking-wide">
+                Instant Mobile PDF
+              </span>
+              <span class="text-xs text-emerald-300 font-bold">120 Medicines</span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-white mt-1">Scan QR or Download Complete Rate List (PDF)</h3>
+            <p class="text-xs text-slate-300 max-w-xl mt-0.5 leading-relaxed">
+              Scan with your mobile camera or download our official 4-page dispensary rate list with <strong>NET Rates</strong> and <strong>MRP</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a href="docs/Pankaj_Medicals_Medicine_Rate_List.pdf" download="Pankaj_Medicals_Medicine_Rate_List.pdf" target="_blank"
+            class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs shadow-lg transition transform hover:-translate-y-0.5">
+            <svg class="w-4 h-4 text-slate-950" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            Download PDF Rate List
+          </a>
+          <a href="products.html"
+            class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition">
+            View Live Catalog &rarr;
+          </a>
         </div>
       </div>
     </div>
@@ -700,6 +778,7 @@
             <p><a href="https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA" target="_blank" rel="noopener noreferrer"
                 class="hover:text-emerald-400 transition">56-C, Seth Ghannumal Road<br>Singar Nagar,
                 Alambagh<br>Lucknow, UP – 226005, India</a></p>
+            <p class="text-emerald-400 font-semibold"><a href="tel:05224010637" class="hover:underline">Phone: 0522-4010637</a></p>
             <p class="text-emerald-400 font-semibold"><a href="tel:+918604832357" class="hover:underline">+91 86048
                 32357 (Ext: 205, 219)</a></p>
             <p class="text-emerald-300 font-semibold"><a href="https://wa.me/918604832357" target="_blank"
@@ -719,7 +798,14 @@
       </div>
 
       <div class="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-        <p>&copy; 2026 Pankaj Medicals. All rights reserved.</p>
+        <div>
+          <p>&copy; 2026 Pankaj Medicals. All rights reserved.</p>
+          <p class="text-[11px] text-slate-400 mt-1 font-mono">
+            GSTIN: <span class="text-slate-300 font-semibold">09AHYPS0236R1Z8</span> &bull; 
+            D.L. No. 1: <span class="text-slate-300 font-semibold">UP322000004253</span> &bull; 
+            D.L. No. 2: <span class="text-slate-300 font-semibold">UP322100004248</span>
+          </p>
+        </div>
         <p class="text-[11px] text-center md:text-right max-w-md text-slate-500">
           Disclaimer: Information on this site is provided for informational purposes and is not a substitute for
           professional medical advice.

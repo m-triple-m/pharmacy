@@ -11,12 +11,18 @@ A premium, modern, reliable, and professional allopathic pharmacy web applicatio
 - **Registered Pharmacists**:
   1. **Mr. Rajjan Lal** (s/o Bhawani Prasad · D. Pharma · Reg. No. **114868**)
   2. **Mr. Vishesh Tripathi** (s/o Rajendra Kumar Tripathi · B. Pharma · Reg. No. **98210**)
+- **Statutory & Regulatory Credentials**:
+  - **GST No.**: `09AHYPS0236R1Z8`
+  - **D.L. No. 1 (Form 20)**: `UP322000004253`
+  - **D.L. No. 2 (Form 21)**: `UP322100004248`
 - **Business Type**: Allopathic Pharmacy
 - **Retail Store Policy**: **Physical, Direct Sale Medical Store Only** (Direct counter sales and in-person purchases only; no online delivery)
 - **Dispensary Hours**: **Open 24 Hours, 7 Days a Week (365 Days)**
 - **Location**: 56-C, Seth Ghannumal Road, Singar Nagar, Alambagh, Lucknow, Uttar Pradesh – 226005, India ([Open on Google Maps](https://maps.app.goo.gl/n2bAiFEpKACvfJ3UA))
 - **Brand Personality**: Premium, Modern, Reliable, Professional
-- **Contact / Helpline**: +91 86048 32357 (Ext: 205, 219)
+- **Phone Numbers**:
+  - **Landline**: `0522-4010637`
+  - **Direct Helpline**: `+91 86048 32357 (Ext: 205, 219)`
 - **WhatsApp**: +91 86048 32357 (`https://wa.me/918604832357`)
 - **Official Email Addresses**:
   - `mail@pankajmedical.in`
@@ -37,7 +43,8 @@ A premium, modern, reliable, and professional allopathic pharmacy web applicatio
 
 - **Brand Identity**: Features the custom **Pankaj Medicals** dual-color logo (`#004289` dark blue and `#00a63f` vivid green) with tagline *"Your Health, Our Priority."*
 - **Header & Navigation**: Brand logo, direct links (`Home`, `Medicines`, `About Us`, `Contact`), and prominent "Upload Rx" and "Contact Pharmacist" quick actions.
-- **Hero Visual**: Showcases the high-resolution authentic store dispensary counter photo (`images/store-counter.jpg`) in a clean, modern frame with live status indicator.
+- **Hero Visual**: Showcases the high-resolution authentic store storefront entrance photo (`images/storefront.jpg`) in a clean, modern frame with live status indicator.
+- **QR Code & PDF Rate List Banner**: Prominent instant mobile access banner enabling visitors to scan the QR code (`images/qr-code-rate-list.png`) or download the complete official 4-page PDF Rate List (`docs/Pankaj_Medicals_Medicine_Rate_List.pdf`).
 - **Leadership & Pharmacists**: Owner **Dr. Pankaj Srivastava** and Registered Pharmacists **Mr. Rajjan Lal** (s/o Bhawani Prasad · Reg. No. 114868) & **Mr. Vishesh Tripathi** (s/o Rajendra Kumar Tripathi · Reg. No. 98210) highlighted across About Us, Contact, and official page footers.
 - **Popular Health Categories**: Quick shortcuts to Prescription, Pain Relief, Vitamins, Skin Care, Cold & Flu, and Devices.
 - **Featured Medicines**: Highlighted medicine cards with verified MRP and therapeutic uses.
@@ -46,30 +53,18 @@ A premium, modern, reliable, and professional allopathic pharmacy web applicatio
 
 ### 2. **Medicines Catalog Page (`products.html`)**
 
-- **All 17 Medicines with Official MRP Only**:
-  1. `TAB.THYRONORM 25MCG` (MRP ₹186.60) — Treatment of Hypothyroidism
-  2. `N/S.NOSIKIND` (MRP ₹54.68) — Nasal stuffiness, moisturizing dry nasal, blockage of nasal passage
-  3. `TAB.ZERODOL SP` (MRP ₹150.85) — Antipyretic, Analgesic properties (Pain & inflammation relief)
-  4. `STERNON S LOTION` (MRP ₹145.31) — Itching, Irritation, Inflammatory skin conditions like Psoriasis, Eczema
-  5. `TAB.DURAJOINT GM` (MRP ₹448.41) — Treatment of Osteoarthritis for joint pain, swelling and stiffness of joint mobility
-  6. `CAP.MUCOLITE SR` (MRP ₹163.44) — Mucolite properties (Passage of mucus)
-  7. `TAB.TOFF DC` (MRP ₹71.03) — Treatment of Dry Cough
-  8. `E- SALIVA` (MRP ₹265.50) — Treatment / Uses of Dryness of mouth
-  9. `TAB.DOX M DT` (MRP ₹74.06) — Uses of Antibiotic properties
-  10. `TAB.PEG SR M 75` (MRP ₹218.48) — Uses of Neuropathic condition (Nerve pain)
-  11. `TAB.STUGERON 25 / 75` (MRP ₹295.96) — Motion sickness, vertigo (Antihistamine & CCB)
-  12. `TAB.STUGERON PLUS` (MRP ₹208.62) — Motion sickness, vertigo
-  13. `TAB.LIMCEE 500MG` (MRP ₹24.68) — Antioxidant (Ascorbic acid / Vitamin C)
-  14. `E/D.ACETIK HC` (MRP ₹225.00) — Treatment of ear infection / inflammation (Antibacterial, Antifungal)
-  15. `TAB.ZINCOVIT` (MRP ₹107.67) — Multivitamin & Minerals
-  16. `TAB.TURMINICE PLUS` (MRP ₹350.00) — Nutraceutical properties (Nutrient deficiency)
-  17. `SYP.BAYERS TONIC` (MRP ₹231.55) — Appetizer properties
-- **Authentic Product Packaging Photos**: 10 products feature high-resolution real package photos (`images/products/`) directly from Pankaj Medicals inventory (*Zerodol-SP, Durajoint GM, Mucolite SR, Stugeron 25, Stugeron Plus, Toff-DC, Nosikind, Sternon-S, E-Saliva Plus, Turminice-Plus*).
-- **Default Medicine Thumbnail**: Unified clean SVG placeholder (`images/medicine-placeholder.svg`) for remaining items.
-- **Enhanced Search**: Instant filtering across Medicine Names, Therapeutic Uses, Active Compositions, and Top Manufacturers (*Abbott, Dr. Reddy's, Ipca, Mankind, ENTOD, NexGenRx, Polsons Derma*).
-- **Dual View Modes**: Cards View & Rate Table View with instant live search and filtering.
-- **Loading State Indicator**: Smooth spinning icon while dataset mounts.
-- **Store Policy Banner**: Reminder that sales are direct physical counter sales only (no online delivery).
+- **Complete 120-Medicine Rate List with NET Rate & Official MRP**:
+  - Full inventory list covering S.No 1 through 120 directly transcribed from Pankaj Medicals verified dispensary rate sheets.
+  - Transparent dual-pricing display showing **NET Rate** (discounted store counter purchase price), official **MRP**, and percentage discount / savings.
+  - Comprehensive clinical therapeutic categories: Prescription Rx, Pain & Joint Care, Cold & Respiratory, Vitamins & Supplements, Skin & Oral Care, and Medical Devices & First Aid.
+- **Authentic Product Packaging Photos**: Features high-resolution real package photos (`images/products/`) directly from Pankaj Medicals inventory (*Zerodol-SP, Durajoint GM, Mucolite SR, Stugeron 25, Stugeron Plus, Toff-DC, Nosikind, Sternon-S, E-Saliva Plus, Turminice-Plus*).
+- **Default Medicine Thumbnail**: Unified clean SVG placeholder (`images/medicine-placeholder.svg`) for all general items.
+- **Enhanced Search & Instant Filtering**: Instant live search across Medicine Names, Therapeutic Uses, Active Formulations, and Top Manufacturers (*Abbott, Dr. Reddy's, Ipca, Mankind, ENTOD, Cipla, Sun Pharma, Sanofi, Lupin, Torrent, Alkem, GSK, Zydus, etc.*).
+- **Dual View Modes & Responsive Pagination**:
+  - **Cards View**: Modern pharmaceutical product cards showing Net Rate, MRP, savings badge, Rx requirement, manufacturer, and 1-click inquiry.
+  - **Rate Table View**: High-density digital rate list matching the dispensary counter paper ledger with S.No, Medicine Name, NET Rate, MRP, Savings, and Uses.
+  - **Dynamic Pagination**: Customizable page sizes (16, 32, 48, or View All items per page) with smart page windowing, Previous/Next navigation, smooth scroll-to-top, and synchronized count indicators across both views.
+- **Store Policy Banner**: Reminder that sales are physical in-store counter purchases only (no online delivery) with 24/7 availability.
 
 ### 3. **About Us Page (`about.html`)**
 
